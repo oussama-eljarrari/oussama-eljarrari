@@ -1,13 +1,86 @@
-# Oussama El Jarrari
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Oussama%20El%20Jarrari&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student%20(ILISI)%20%7C%20Full-Stack%20%26%20Deep%20Learning&descAlignY=60&descSize=16" width="100%" />
+</div>
 
-**Software development | C++ · TypeScript · Angular**
+<p align="center">
+  <a href="https://www.linkedin.com/in/oussama-el-jarrari">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:oussamaeljarrari06@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/oussama-eljarrari">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-I build software projects while strengthening my foundations in algorithms,
-data structures, and web development. I enjoy turning concepts into practical,
-well-documented applications.
+---
 
+### About Me
 
+```ts
+const oussama = {
+  role: "Software Engineering Student (ILISI)",
+  location: "Morocco",
+  focus: ["Full-Stack Architecture", "Clean Code", "Deep Learning"],
+  currentlyBuilding: "Web apps with Angular/React, Jakarta EE MVC & Deep Learning projects",
+  openTo: "PFA / PFE Internships & Engineering Collaborations"
+};
+```
 
-## Contact
+---
 
-- GitHub: [@oussama-eljarrari](https://github.com/oussama-eljarrari)
+### Tech Stack
+
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+</p>
+
+**Frameworks & Libraries**
+<p>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jakarta_EE-1E3A8A?style=for-the-badge&logo=eclipseide&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+</p>
+
+**AI, Data & DevOps Tools**
+<p>
+  <img src="https://img.shields.io/badge/Deep_Learning-0F172A?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
+
+---
+
+### Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[E-Wallet React](https://github.com/oussama-eljarrari/E-wallet_react)** | Personal finance & dashboard web application | `React` `Vite` `JS` |
+| **[Jakarta EE MVC](https://github.com/oussama-eljarrari/-tp2-nombre-mysterieux)** | Web app following strict MVC architecture | `Java` `Jakarta EE` `Maven` |
+| **[Top 10 Songs](https://github.com/oussama-eljarrari/top10_songs)** | Containerized Node.js app with UML class design | `Node.js` `Docker` `JS` |
+| **[Weather App](https://github.com/oussama-eljarrari/meteo-app)** | Modern weather dashboard built with Angular | `Angular` `TypeScript` |
+
+---
+
+### GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=oussama-eljarrari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oussama-eljarrari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=90&section=footer" width="100%" />
+</div>
