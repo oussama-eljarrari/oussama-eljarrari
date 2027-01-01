@@ -1,17 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Oussama%20El%20Jarrari&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student%20(ILISI)%20%7C%20Full-Stack%20%26%20Deep%20Learning&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Oussama%20El%20Jarrari&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student%20-%20Full-Stack%20and%20Deep%20Learning&descAlignY=60&descSize=16" width="100%" />
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/oussama-el-jarrari">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:oussamaeljarrari06@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/oussama-eljarrari">
-    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://www.linkedin.com/in/oussama-el-jarrari"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:oussamaeljarrari06@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/oussama-eljarrari"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
@@ -23,7 +17,7 @@ const oussama = {
   role: "Software Engineering Student (ILISI)",
   location: "Morocco",
   focus: ["Full-Stack Architecture", "Clean Code", "Deep Learning"],
-  currentlyBuilding: "Web apps with Angular/React, Jakarta EE MVC & Deep Learning projects",
+  building: ["Angular & React apps", "Jakarta EE MVC", "Deep Learning"],
   openTo: "PFA / PFE Internships & Engineering Collaborations"
 };
 ```
@@ -77,8 +71,7 @@ const oussama = {
 ### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=oussama-eljarrari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oussama-eljarrari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=oussama-eljarrari&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
 
 <div align="center">
