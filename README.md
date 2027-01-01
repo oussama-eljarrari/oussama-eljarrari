@@ -14,11 +14,13 @@
 
 ```ts
 const oussama = {
-  role: "Software Engineering Student (ILISI)",
+  role: "Software Engineering Student @ ILISI",
   location: "Morocco",
-  focus: ["Full-Stack Architecture", "Clean Code", "Deep Learning"],
-  building: ["Angular & React apps", "Jakarta EE MVC", "Deep Learning"],
-  openTo: "PFA / PFE Internships & Engineering Collaborations"
+  web: ["Angular", "React", "Node.js", "Jakarta EE"],
+  databases: ["Oracle", "SQL Server", "PL/SQL"],
+  ai: ["Python", "Deep Learning"],
+  fundamentals: ["C++", "Algorithms", "Data Structures"],
+  openTo: "PFA / PFE Internships"
 };
 ```
 
@@ -45,6 +47,13 @@ const oussama = {
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
 </p>
 
+**Databases**
+<p>
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PL%2FSQL-C74634?style=for-the-badge" />
+</p>
+
 **AI, Data & DevOps Tools**
 <p>
   <img src="https://img.shields.io/badge/Deep_Learning-0F172A?style=for-the-badge&logo=python&logoColor=white" />
@@ -62,7 +71,7 @@ const oussama = {
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[E-Wallet React](https://github.com/oussama-eljarrari/E-wallet_react)** | Personal finance & dashboard web application | `React` `Vite` `JS` |
-| **[Jakarta EE MVC](https://github.com/oussama-eljarrari/-tp2-nombre-mysterieux)** | Web app following strict MVC architecture | `Java` `Jakarta EE` `Maven` |
+| **[Jakarta EE](https://github.com/oussama-eljarrari/-tp2-nombre-mysterieux)** | Web app following strict MVC architecture | `Java` `Jakarta EE` `Maven` |
 | **[Top 10 Songs](https://github.com/oussama-eljarrari/top10_songs)** | Containerized Node.js app with UML class design | `Node.js` `Docker` `JS` |
 | **[Weather App](https://github.com/oussama-eljarrari/meteo-app)** | Modern weather dashboard built with Angular | `Angular` `TypeScript` |
 
